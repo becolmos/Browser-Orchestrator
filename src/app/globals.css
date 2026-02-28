@@ -1,1 +1,40 @@
 @import "tailwindcss";
+
+/* ── Scrollbar styling ──────────────────────────────────────────────────────── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #404040 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #404040;
+  border-radius: 3px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #525252;
+}
+
+/* ── Focus ring offset for dark backgrounds ─────────────────────────────────── */
+:root {
+  color-scheme: dark;
+}
+
+/* ── Smooth transitions for status changes ──────────────────────────────────── */
+[data-status] {
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+/* ── Tabular numbers for metrics ────────────────────────────────────────────── */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
